@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de Franco Seccaspina, Programador FullStack Junior.">
+    <meta name="theme-color" content="#0B1522">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css" integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./index.css">
+    <title>Portfolio</title>
+</head>
+<body>
+    <div class="contenedor-header">
+        <header>
+            <div class="logo">
+                <a href="#">Soy Franco !</a>
+            </div>
+
+            <nav id="nav">
+                <ul>
+                    <li><a href="#inicio">INICIO</a></li>
+                    <li><a href="#sobremi">SOBRE MI</a></li>
+                    <li><a href="#skills">SKILLS</a></li>
+                    <li><a href="#curriculum">CURRICULUM</a></li>
+                    <li><a href="#portfolio">PORTFOLIO</a></li>
+                    <li><a href="#contacto">CONTACTO</a></li>
+                </ul>
+            </nav>
+
+            <button class="nav-responsive" id="btnMenu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </header>
+    </div>
+
+    <section class="inicio" id="inicio">
+        <div class="contenido-banner">
+            <div class="contenedor-img">
+                <img src="./images/Foto Currículum.jpg" alt="Foto de Franco Seccaspina">
+            </div>
+
+            <h1>Franco Seccaspina</h1>
+            <h2 data-typed>Programador FullStack Junior</h2>
+
+            <div class="redes">
+                <a href="https://www.linkedin.com/in/franco-seccaspina-4a9536216/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/FrancoSeccaspina" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#contacto" aria-label="Contacto"><i class="fa-solid fa-mobile"></i></a>
+                <a href="mailto:francosec2002@hotmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="sobremi" id="sobremi">
+        <div class="contenido-seccion">
+            <h2>Sobre Mi</h2>
+
+            <p><span>Hola, soy Franco Seccaspina.</span> He realizado varios cursos de programación , el ultimo que realice fue en Digital House, el cual me recibì de Programador FullStack.
+                Lo que estyo buscando es mi primer empleo como progrmador, para poder demostrar todos mis conocimientos adquiridos y podes a la vez adquirir mas conocimientos
+                mediante la practica y aquellos lo cual me pueda nutrir.
+            </p>
+
+            <div class="fila">
+                <div class="col">
+                    <h3>Datos Personales</h3>
+
+                    <ul>
+                        <li><strong>Cumpleaños</strong>02-06-2002</li>
+                        <li><strong>Teléfono</strong>1156663919</li>
+                        <li><strong>Email</strong>francosec2002@hotmail.com</li>
+                        <li><strong>Website</strong>https://github.com/FrancoSeccaspina</li>
+                        <li><strong>Dirección</strong>Martin Capelo, Buenos Aires, Banfield</li>
+                    </ul>
+                </div>
+                <div class="col">
+                    <h3>Intereses</h3>
+                    <div class="contenedor-intereses">
+                        <div class="interes">
+                            <i class="fa-solid fa-gamepad"></i><span>JUEGOS</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-headphones"></i><span>MUSICA</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-plane"></i><span>VIAJAR</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-car"></i><span>AUTOS</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-regular fa-futbol"></i><span>FOOTBALL</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-sharp fa-solid fa-paintbrush"></i><span>PINTAR</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-dumbbell"></i><span>GYM</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-mobile"></i><span>MOBILE</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button type="button" id="btnCV" data-cv="./docs/cv.pdf">
+                Descargar CV <i class="fa-solid fa-download"></i><span class="overlay"></span>
+            </button>
+        </div>
+    </section>
+
+    <section class="skills" id="skills">
+        <div class="contenido-seccion">
+            <h2>Skills</h2>
+
+            <div class="fila">
+                <div class="col">
+                    <h3>Technical Skills</h3>
+                    <div class="skill">
+                        <span>HTML & CSS</span>
+                        <div class="barra-skill">
+                            <div class="progreso" style="--nivel:90%"><span>90%</span></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Photoshop</span>
+                        <div class="barra-skill">
+                            <div class="progreso" style="--nivel:20%"><span>20%</span></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>JavaScript</span>
+                        <div class="barra-skill">
+                            <div class="progreso" style="--nivel:40%"><span>40%</span></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Apis</span>
+                        <div class="barra-skill">
+                            <div class="progreso" style="--nivel:40%"><span>40%</span></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>REACT</span>
+                        <div class="barra-skill">
+                            <div class="progreso" style="--nivel:40%"><span>40%</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <h3>Professional Skills</h3>
+                    <div class="skill">
+                        <span>Comunicación</span>
+                        <div class="barra-skill">
+                            <div class="progreso" style="--nivel:90%"><span>90%</span></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Trabajo en Equipo</span>
+                        <div class="barra-skill">
+                            <div class="progreso" style="--nivel:100%"><span>100%</span></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Creatividad</span>
+                        <div class="barra-skill">
+                            <div class="progreso" style="--nivel:50%"><span>50%</span></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Dedicación</span>
+                        <div class="barra-skill">
+                            <div class="progreso" style="--nivel:100%"><span>100%</span></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Proyect Management</span>
+                        <div class="barra-skill">
+                            <div class="progreso" style="--nivel:40%"><span>40%</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="curriculum" class="curriculum">
+        <div class="contenido-seccion">
+            <h2>Curriculum</h2>
+
+            <div class="fila">
+
+                <!-- 1 - IZQUIERDA -->
+                <div class="col izquierda">
+                    <div class="item izq">
+                        <h3>Educación</h3>
+                        <h4>Diseño y Desarrollo Web</h4>
+                        <span class="casa">Escuela Da Vinci</span>
+                        <span class="fecha">10-03-2022 - 20-12-2022</span>
+
+                        <p>
+                            Formación orientada al diseño y desarrollo de páginas web.
+                            Durante la cursada adquirí conocimientos en HTML, CSS,
+                            WordPress y Bootstrap 5, realizando diferentes proyectos
+                            y trabajos prácticos.
+                        </p>
+
+                        <div class="conectori">
+                            <div class="circuloi"></div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- 2 - DERECHA -->
+                <div class="col derecha">
+                    <div class="item der">
+                        <h4>Programador Web FullStack</h4>
+                        <span class="casa">Digital House</span>
+                        <span class="fecha">10-05-2022 - 20-12-2022</span>
+
+                        <p>
+                            Formación orientada al desarrollo web FullStack.
+                            Durante la cursada desarrollé proyectos grupales y
+                            adquirí conocimientos en HTML, CSS, JavaScript,
+                            React.js, Node.js y consumo de APIs.
+                        </p>
+
+                        <div class="conectori">
+                            <div class="circuloi"></div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- 3 - IZQUIERDA -->
+                <div class="col izquierda">
+                    <div class="item izq">
+                        <h4>Tecnicatura en Programación de Computadoras</h4>
+                        <span class="casa">Universidad Nacional de Lomas de Zamora</span>
+                        <span class="fecha">06-03-2023 - 04-07-2025</span>
+
+                        <p>
+                            Formación orientada al desarrollo de software y al
+                            conocimiento de diferentes lenguajes y tecnologías.
+                            Durante la carrera adquirí conocimientos en Java,
+                            JavaScript, React, .NET, C#, C++, Visual Basic, Python,
+                            HTML, CSS y MySQL, además de conceptos de bases de datos,
+                            ciberseguridad y arquitectura de computadoras.
+                        </p>
+
+                        <div class="conectori">
+                            <div class="circuloi"></div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- 4 - DERECHA -->
+                <div class="col derecha">
+                    <div class="item der">
+                        <h4>Licenciatura en Gestión de la Información</h4>
+                        <span class="casa">Universidad Nacional de Lomas de Zamora</span>
+                        <span class="fecha">2026 - Actualidad</span>
+
+                        <p>
+                            Formación enfocada en la gestión, análisis y
+                            aprovechamiento estratégico de la información dentro
+                            de las organizaciones. Actualmente, la carrera aborda
+                            conceptos relacionados con la infraestructura
+                            empresarial, la gestión de datos y la importancia de
+                            reconocer la información como un recurso valioso,
+                            estratégico y que debe ser correctamente administrado
+                            y protegido.
+                        </p>
+
+                        <div class="conectori">
+                            <div class="circuloi"></div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- 5 - IZQUIERDA -->
+                <div class="col izquierda">
+                    <div class="item izq">
+                        <h3>Experiencia de trabajo</h3>
+                        <h4>Camarero</h4>
+                        <span class="casa">I Fresh Central Market</span>
+                        <span class="fecha">15-11-2021 - 14-02-2022</span>
+
+                        <p>
+                            Atención y recepción de clientes, toma y entrega de
+                            pedidos, verificación de las órdenes y preparación
+                            del salón para los diferentes servicios de desayuno,
+                            almuerzo, merienda y cena. También realicé tareas de
+                            fajinado y secado de vajilla.
+                        </p>
+
+                        <div class="conectori">
+                            <div class="circuloi"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="portfolio" id="portfolio">
+        <div class="contenido-seccion">
+            <h2>PORTFOLIO</h2>
+
+            <div class="galeria" id="galeria">
+                <!-- Las tarjetas se generan dinámicamente desde scripts/index.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox para ver el proyecto en grande -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Vista del proyecto" hidden>
+        <button class="cerrar-lightbox" id="cerrarLightbox" type="button" aria-label="Cerrar">&times;</button>
+        <img src="" alt="" id="lightboxImg">
+        <div class="lightbox-info">
+            <h3 id="lightboxTitulo"></h3>
+            <p id="lightboxDescripcion"></p>
+        </div>
+    </div>
+
+    <section class="contacto" id="contacto">
+        <div class="contenido-seccion">
+            <h2>CONTACTO</h2>
+
+            <div class="fila">
+                <form class="col" id="formContacto" novalidate>
+                    <input type="text" name="nombre" placeholder="Tú Nombre" aria-label="Tú Nombre" autocomplete="name">
+                    <input type="tel" name="telefono" placeholder="Numero de telefono" aria-label="Numero de telefono" autocomplete="tel">
+                    <input type="email" name="correo" placeholder="Dirección de correo" aria-label="Dirección de correo" autocomplete="email">
+                    <input type="text" name="tema" placeholder="Tema" aria-label="Tema">
+                    <textarea name="mensaje" id="mensaje" cols="30" rows="10" placeholder="Mensaje" aria-label="Mensaje"></textarea>
+
+                    <button type="submit">Enviar Mensaje<i class="fa-solid fa-paper-plane"></i>
+                        <span class="overlay"></span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <a href="#inicio" class="arriba" aria-label="Volver arriba"><i class="fa-solid fa-angles-up"></i></a>
+        <div class="redes">
+            <a href="https://www.linkedin.com/in/franco-seccaspina-4a9536216/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="RSS"><i class="fa-solid fa-rss"></i></a>
+            <a href="#contacto" aria-label="Contacto"><i class="fa-solid fa-mobile"></i></a>
+            <a href="mailto:francosec2002@hotmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
